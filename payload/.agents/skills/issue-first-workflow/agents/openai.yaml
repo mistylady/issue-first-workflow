@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue First Workflow"
+  short_description: "変更前にrepo issueを起票して検査まで行う"
+  default_prompt: "Use $issue-first-workflow to create or check the required repo issue before changing repo files."
